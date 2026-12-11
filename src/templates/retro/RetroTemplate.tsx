@@ -182,7 +182,7 @@ export default function RetroTemplate() {
           </Reveal>
 
           {/* About + services */}
-          <Win id="about" title="Control Panel — About Me" icon="⚙️">
+          <Win id="about" title="Control Panel - About Me" icon="⚙️">
             <div className="win-in space-y-3 bg-white p-4">
               {profile.about.map((p) => (
                 <p key={p}>{p}</p>
@@ -251,7 +251,7 @@ export default function RetroTemplate() {
           </Win>
 
           {/* Notepad: experience */}
-          <Win id="experience" title="experience.txt — Notepad" icon="📝" bodyClassName="p-1">
+          <Win id="experience" title="experience.txt - Notepad" icon="📝" bodyClassName="p-1">
             <div className="flex gap-4 px-2 py-1 font-pixel text-sm">
               {["File", "Edit", "Search", "Help"].map((m) => (
                 <span key={m}>
@@ -281,7 +281,7 @@ export default function RetroTemplate() {
 
           <div className="grid gap-8 lg:grid-cols-5">
             {/* Explorer details view: education */}
-            <Win title="Education — Details" icon="🎓" className="lg:col-span-3" bodyClassName="p-1">
+            <Win title="Education - Details" icon="🎓" className="lg:col-span-3" bodyClassName="p-1">
               <div className="win-in overflow-x-auto bg-white">
                 <table className="w-full min-w-[480px] text-left text-lg">
                   <thead className="font-pixel text-sm">
@@ -318,7 +318,7 @@ export default function RetroTemplate() {
           </div>
 
           {/* Setup wizard: skills */}
-          <Win id="skills" title="Setup — Installing Skills" icon="💾">
+          <Win id="skills" title="Setup - Installing Skills" icon="💾">
             <div className="grid gap-6 md:grid-cols-[140px_1fr]">
               <div className="hidden bg-gradient-to-b from-[#000080] to-[#1084d0] p-3 font-pixel text-white md:block">
                 <p className="text-2xl font-bold leading-none">Skills 95</p>
@@ -366,7 +366,7 @@ export default function RetroTemplate() {
           </Win>
 
           {/* Mail client: contact */}
-          <Win id="contact" title="New Message — Outlook Express" icon="✉️" bodyClassName="p-1">
+          <Win id="contact" title="New Message - Outlook Express" icon="✉️" bodyClassName="p-1">
             <div className="flex flex-wrap gap-1 p-1">
               <a href={`mailto:${profile.email}`} className={btn}>
                 📨 Send
@@ -397,7 +397,7 @@ export default function RetroTemplate() {
             <div className="win-in bg-white p-4 text-2xl">
               <p>Hi {profile.shortName},</p>
               <p className="mt-3">
-                I have a project in mind — reels, ads, motion graphics or something new. Let&apos;s
+                I have a project in mind - reels, ads, motion graphics or something new. Let&apos;s
                 talk!
               </p>
               <p className="mt-6 font-pixel text-sm text-[#808080]">Attachments:</p>

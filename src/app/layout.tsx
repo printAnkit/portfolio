@@ -54,11 +54,11 @@ const fontVars = [inter, spaceGrotesk, jetbrains, instrument, archivo, spaceMono
 const templateScript = `try{var a=${JSON.stringify(templates.map((t) => t.id))},u=new URLSearchParams(location.search).get("template"),s=localStorage.getItem(${JSON.stringify(TEMPLATE_STORAGE_KEY)}),t=a.indexOf(u)>-1?u:a.indexOf(s)>-1?s:a[0];document.documentElement.dataset.template=t}catch(e){}`;
 
 export const metadata: Metadata = {
-  title: "Laxmi Singh — Video Editor & Motion Designer",
+  title: "Laxmi Singh | Video Editor & Motion Designer",
   description:
     "Portfolio of Laxmi Singh, a Delhi-based video editor, motion graphics and graphic designer creating short-form, ad and AI-powered video content.",
   openGraph: {
-    title: "Laxmi Singh — Video Editor & Motion Designer",
+    title: "Laxmi Singh | Video Editor & Motion Designer",
     description:
       "Video editing, motion graphics, graphic design and AI video production.",
     images: ["/images/laxmi.jpg"],

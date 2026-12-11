@@ -3,7 +3,7 @@ export const profile = {
   shortName: "Laxmi",
   role: "Video Editor & Motion Designer",
   tagline:
-    "I craft scroll-stopping videos, motion graphics and visual design that help brands tell their story — and grow.",
+    "I craft scroll-stopping videos, motion graphics and visual design that help brands tell their story and grow.",
   location: "New Delhi, India",
   email: "laxmi35singh35@gmail.com",
   phone: "+91 78380 29984",
@@ -11,11 +11,11 @@ export const profile = {
   behance: "https://www.behance.net/laxmisingh01",
   about: [
     "I do professional video editing, motion graphics and graphic design to create engaging visual content. I focus on delivering creative, high-quality videos and designs that help brands communicate their message effectively.",
-    "From short-form social reels and ad creatives to AI-powered talking-head videos, I handle the full pipeline — scripting hooks and CTAs, editing, animation, typography and color grading.",
+    "From short-form social reels and ad creatives to AI-powered talking-head videos, I handle the full pipeline: scripting hooks and CTAs, editing, animation, typography and color grading.",
   ],
 };
 
-// Links with an empty href are hidden — paste the profile URL to show them.
+// Links with an empty href are hidden; paste the profile URL to show them.
 export const socials = [
   { id: "behance", label: "Behance", href: "https://www.behance.net/laxmisingh01" },
   { id: "whatsapp", label: "WhatsApp", href: "https://wa.me/917838029984" },
@@ -58,7 +58,39 @@ export const services = [
 
 export const projects = [
   {
-    title: "Showreel — Video Editing Portfolio",
+    title: "Talking Head: Shorts Editing",
+    description:
+      "Vertical talking-head shorts with kinetic captions, B-roll and punch-in pacing that holds attention to the last frame.",
+    tags: ["Shorts", "Captions", "Premiere Pro"],
+    image: "/images/talking-head.jpeg",
+    href: "https://www.behance.net/laxmisingh01",
+  },
+  {
+    title: "AI Clone Video & Editing",
+    description:
+      "AI clone videos built with HeyGen and ElevenLabs, then cut into polished, on-brand shorts.",
+    tags: ["HeyGen", "ElevenLabs", "AI Video"],
+    image: "/images/ai-clone.jpeg",
+    href: "https://www.behance.net/laxmisingh01",
+  },
+  {
+    title: "On the Screen: Shorts Editing",
+    description:
+      "Screen-led shorts that turn an app walkthrough into a story, with motion UI callouts and search-style hooks.",
+    tags: ["Motion UI", "After Effects", "Shorts"],
+    image: "/images/on-the-screen.jpeg",
+    href: "https://www.behance.net/laxmisingh01",
+  },
+  {
+    title: "Podcast Editing",
+    description:
+      "Long-form podcast edits: clean audio, multicam cuts, captions and highlight clips for socials.",
+    tags: ["Podcast", "Audio", "Multicam"],
+    image: "/images/podcast-editing.jpeg",
+    href: "https://www.behance.net/laxmisingh01",
+  },
+  {
+    title: "Showreel: Video Editing Portfolio",
     description:
       "A curated reel of my editing and motion work, built in Premiere Pro and After Effects.",
     tags: ["Premiere Pro", "After Effects", "Motion"],
@@ -71,7 +103,7 @@ export const experience = [
   {
     role: "Video Editor & Content Creator",
     company: "OPTM Healthcare",
-    period: "Aug 2026 — Present",
+    period: "Aug 2026 - Present",
     // YYYY-MM; end: null means ongoing. Used to place clips on the Studio timeline.
     start: "2026-08",
     end: null,
@@ -85,7 +117,7 @@ export const experience = [
   {
     role: "Social Media Video Editor",
     company: "Reel Rack (Startup)",
-    period: "Mar — May 2026",
+    period: "Mar - May 2026",
     start: "2026-03",
     end: "2026-05",
     points: [
@@ -96,7 +128,7 @@ export const experience = [
   {
     role: "Freelance Video Editor & Graphic Designer",
     company: "Self-employed",
-    period: "2025 — Present",
+    period: "2025 - Present",
     start: "2025-01",
     end: null,
     points: [
@@ -109,14 +141,14 @@ export const education = [
   {
     title: "Advanced Motion Graphics Course",
     place: "D.G Royals Institute & Company",
-    period: "Aug 2025 — May 2026",
+    period: "Aug 2025 - May 2026",
     start: "2025-08",
     end: "2026-05",
   },
   {
     title: "Bachelor of Arts in English",
     place: "Delhi University",
-    period: "2025 — Present",
+    period: "2025 - Present",
     start: "2025-08",
     end: null,
   },

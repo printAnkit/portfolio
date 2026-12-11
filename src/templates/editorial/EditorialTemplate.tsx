@@ -32,7 +32,7 @@ export default function EditorialTemplate() {
       <header className="sticky top-0 z-50 border-b border-[#1a1714] bg-[#f3eee4]/95 backdrop-blur">
         <nav className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-5">
           <p className="text-xs font-semibold uppercase tracking-[0.25em]">
-            Vol. 01 <span className="hidden sm:inline">— The Portfolio Issue</span>
+            Vol. 01 <span className="hidden sm:inline">· The Portfolio Issue</span>
           </p>
           <ul className="hidden items-center gap-7 md:flex">
             {navLinks.map((l) => (
@@ -167,7 +167,7 @@ export default function EditorialTemplate() {
                   </div>
                   <ul className="space-y-2 text-[15px] leading-relaxed text-[#1a1714]/75 md:col-span-5">
                     {job.points.map((pt) => (
-                      <li key={pt}>— {pt}</li>
+                      <li key={pt}>• {pt}</li>
                     ))}
                   </ul>
                 </article>
@@ -182,7 +182,7 @@ export default function EditorialTemplate() {
                 <div key={e.title} className="border-t border-[#1a1714]/25 py-4">
                   <p className="font-semibold">{e.title}</p>
                   <p className="text-sm text-[#1a1714]/65">
-                    {e.place} — {e.period}
+                    {e.place} · {e.period}
                   </p>
                 </div>
               ))}
@@ -215,7 +215,7 @@ export default function EditorialTemplate() {
           </div>
           <p className="mt-8 text-[#1a1714]/75">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1a1714]">
-              AI in the workflow —{" "}
+              AI in the workflow:{" "}
             </span>
             <span className="font-editorial text-xl italic">{aiTools.join(", ")}.</span>
           </p>

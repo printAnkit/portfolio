@@ -8,7 +8,7 @@ export const templates = [
   {
     id: "studio",
     name: "Studio Cut",
-    description: "An editing suite — timeline & scopes",
+    description: "An editing suite with timeline & scopes",
     swatch: ["#1b1b1d", "#4fa3ff", "#9b87f5"],
   },
   {

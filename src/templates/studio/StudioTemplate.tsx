@@ -337,7 +337,7 @@ export default function StudioTemplate() {
                         <div
                           className="absolute inset-y-0 overflow-hidden rounded-sm border-l-2 border-white/40 px-2 py-1 text-black"
                           style={{ ...clipStyle(job.start, job.end), backgroundColor: clipColors[i] }}
-                          title={`${job.company} — ${job.period}`}
+                          title={`${job.company} · ${job.period}`}
                         >
                           <p className="truncate font-bold">{job.company}</p>
                           <p className="truncate opacity-70">{job.period}</p>

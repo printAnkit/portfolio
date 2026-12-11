@@ -298,8 +298,8 @@ export default function BrutalTemplate() {
             <p className="mt-6 font-bold">
               <a href={profile.phoneHref} className="underline decoration-[3px] underline-offset-4">
                 {profile.phone}
-              </a>{" "}
-              — {profile.location}
+              </a>{" · "}
+              {profile.location}
             </p>
             <SocialLinks
               className="mt-8 gap-3"
@@ -311,7 +311,7 @@ export default function BrutalTemplate() {
       </main>
 
       <footer className="border-t-[3px] border-black bg-black py-6 text-center text-sm font-bold uppercase text-[#ffd43b]">
-        © 2026 {profile.name} — made loud in New Delhi
+        © 2026 {profile.name} · made loud in New Delhi
       </footer>
     </div>
   );
